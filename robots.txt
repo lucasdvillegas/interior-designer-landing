@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitio de demostración. Sustituye este archivo por el definitivo
+# cuando publiques el proyecto en tu dominio.

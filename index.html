@@ -1,0 +1,1438 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lía Ferrer — Interiorismo cálido y a medida | Madrid</title>
+  <meta name="description"
+    content="Estudio de interiorismo en Madrid. Diseño hogares cálidos, funcionales y atemporales con materiales nobles y una paleta que abraza." />
+  <meta name="theme-color" content="#FAF6EF" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lía Ferrer — Interiorismo con alma" />
+  <meta property="og:description"
+    content="Espacios que se sienten como casa. Proyectos de interiorismo y reformas integrales a medida." />
+  <meta property="og:image" content="assets/img/hero.jpg" />
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23B2532C'/%3E%3Cpath d='M9 31V17L20 8l11 9v14' fill='none' stroke='%23FAF6EF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M15 31V23a5 5 0 0 1 10 0v8' fill='none' stroke='%23FAF6EF' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: "#FAF6EF",
+            sand: "#F1E8DB",
+            linen: "#E5D6C3",
+            ink: "#1C1917",
+            clay: {
+              DEFAULT: "#B2532C",
+              dark: "#8C3D1F",
+              light: "#C9744D",
+            },
+            olive: "#6E6B52",
+          },
+          fontFamily: {
+            sans: ["Inter", "system-ui", "sans-serif"],
+            display: ["Bricolage Grotesque", "Inter", "sans-serif"],
+            serif: ["Instrument Serif", "Georgia", "serif"],
+          },
+          boxShadow: {
+            soft: "0 24px 60px -28px rgba(28,25,23,.35)",
+          },
+        },
+      },
+    };
+  </script>
+  <script>
+    document.documentElement.classList.add("js");
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="bg-cream font-sans text-ink antialiased">
+  <a href="#inicio"
+    class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-full focus:bg-ink focus:px-5 focus:py-3 focus:text-sm focus:text-cream">Saltar
+    al contenido</a>
+
+  <header id="site-header" class="fixed inset-x-0 top-0 z-50">
+    <div class="mx-auto flex h-20 max-w-[1240px] items-center justify-between px-5 sm:px-8">
+      <a href="#inicio" class="group flex items-center gap-3" aria-label="Lía Ferrer Interiorismo, volver al inicio">
+        <span
+          class="grid h-10 w-10 place-items-center rounded-xl bg-clay text-cream transition-transform duration-300 group-hover:-rotate-3">
+          <svg viewBox="0 0 32 32" fill="none" class="h-6 w-6" aria-hidden="true">
+            <path d="M4.5 27V13.5L16 4.5l11.5 9V27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M12 27v-7.5a4 4 0 0 1 8 0V27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="leading-none">
+          <span class="block font-display text-lg font-extrabold tracking-[-0.02em] sm:text-xl">LÍA FERRER</span>
+          <span class="mt-1 block text-[9px] font-medium uppercase tracking-[0.3em] text-ink/65">Interiorismo</span>
+        </span>
+      </a>
+
+      <nav class="hidden items-center gap-8 lg:flex" aria-label="Principal">
+        <a href="#estudio" class="nav-link">Estudio</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#proceso" class="nav-link">Proceso</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contacto" class="btn btn-primary btn-sm hidden sm:inline-flex">Hablemos
+          <span class="arrow-disc">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </span>
+        </a>
+
+        <button id="menu-btn" type="button"
+          class="grid h-11 w-11 place-items-center rounded-full border border-ink/15 text-ink transition hover:border-ink/40 hover:bg-cream lg:hidden"
+          aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false">
+          <svg id="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" class="h-5 w-5" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+            stroke-linecap="round" class="hidden h-5 w-5" aria-hidden="true">
+            <path d="m6 6 12 12M18 6 6 18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Menú móvil -->
+  <div id="mobile-menu" class="fixed inset-0 z-40 hidden bg-cream lg:hidden" aria-label="Menú de navegación móvil">
+    <div class="flex h-full flex-col overflow-y-auto px-6 pb-10 pt-28">
+      <nav class="flex flex-col gap-4" aria-label="Menú móvil">
+        <a href="#inicio" class="mobile-link">Inicio</a>
+        <a href="#estudio" class="mobile-link">Estudio</a>
+        <a href="#servicios" class="mobile-link">Servicios</a>
+        <a href="#proyectos" class="mobile-link">Proyectos</a>
+        <a href="#contacto" class="mobile-link">Contacto</a>
+      </nav>
+
+      <div class="mt-auto border-t border-ink/10 pt-8">
+        <a href="#contacto" class="btn btn-primary w-full">Reservar una consulta
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+            stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </a>
+        <div class="mt-7 flex flex-col gap-1 text-sm text-ink/60 sm:flex-row sm:items-center sm:justify-between">
+          <a href="mailto:hola@liaferrer.es" class="transition hover:text-clay">hola@liaferrer.es</a>
+          <a href="tel:+34600123456" class="transition hover:text-clay">+34 600 123 456</a>
+        </div>
+        <p class="mt-4 text-[10px] uppercase tracking-[0.24em] text-ink/65">
+          Madrid · Proyectos en toda España
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <main id="inicio">
+    <!-- Hero -->
+    <section class="relative overflow-hidden pb-14 pt-28 sm:pt-32 lg:pb-20 lg:pt-40">
+      <div class="pointer-events-none absolute -right-40 top-10 h-[34rem] w-[34rem] rounded-full bg-linen/50 blur-3xl"
+        aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -left-32 bottom-0 h-80 w-80 rounded-full bg-sand/70 blur-3xl"
+        aria-hidden="true"></div>
+
+      <div class="relative mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-8">
+          <!-- Texto -->
+          <div class="relative z-10 lg:col-span-6 lg:pr-6 xl:col-span-7">
+            <p class="eyebrow reveal">Interiorismo con alma · Madrid</p>
+
+            <h1
+              class="reveal mt-6 font-display text-[clamp(2.65rem,5.6vw,4.9rem)] font-extrabold uppercase leading-[0.92] tracking-[-0.04em]">
+              Espacios<br />que se sienten<br />como
+              <span class="font-serif font-normal italic normal-case tracking-[-0.01em] text-clay">casa.</span>
+            </h1>
+
+            <p class="reveal mt-7 max-w-md text-[0.95rem] leading-relaxed text-ink/65 sm:text-base" data-delay="1">
+              Diseño interiores cálidos, funcionales y llenos de carácter.
+              Creo hogares que se adaptan a tu forma de vivir —no al revés—,
+              con materiales nobles, luz natural y una paleta que abraza.
+            </p>
+
+            <div class="reveal mt-9 flex flex-wrap items-center gap-3" data-delay="2">
+              <a href="#proyectos" class="btn btn-primary group">
+                Ver proyectos
+                <span class="arrow-disc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                    stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </span>
+              </a>
+              <a href="#estudio" class="btn btn-outline">Conóceme</a>
+            </div>
+
+            <div class="reveal mt-9 flex flex-wrap items-center gap-4" data-delay="3">
+              <div class="flex -space-x-3" aria-hidden="true">
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-full border-2 border-cream bg-clay text-[10px] font-semibold text-cream">MC</span>
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-full border-2 border-cream bg-ink text-[10px] font-semibold text-cream">JR</span>
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-full border-2 border-cream bg-olive text-[10px] font-semibold text-cream">CN</span>
+                <span
+                  class="grid h-10 w-10 place-items-center rounded-full border-2 border-cream bg-sand text-[10px] font-semibold text-ink">+60</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-2">
+                  <span class="flex gap-0.5 text-clay" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-3.5 w-3.5">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                  </span>
+                  <span class="text-xs font-semibold">4,9 / 5</span>
+                </div>
+                <p class="mt-1 text-xs text-ink/65">
+                  +180 hogares transformados
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Imagen -->
+          <div class="relative lg:col-span-6 xl:col-span-5">
+            <div class="relative mx-auto w-full max-w-[480px] lg:max-w-none">
+              <div class="absolute -inset-3 rounded-[2.6rem] border border-ink/10 sm:-inset-4" aria-hidden="true"></div>
+
+              <figure class="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-linen shadow-soft">
+                <img src="assets/img/hero.jpg"
+                  alt="Salón cálido con sofá gris, mesa de madera, plantas y grandes ventanales"
+                  class="h-full w-full object-cover object-center" fetchpriority="high" />
+                <div class="absolute inset-0 bg-gradient-to-t from-ink/45 via-transparent to-transparent"
+                  aria-hidden="true"></div>
+                <figcaption
+                  class="absolute bottom-4 left-4 right-4 flex items-end justify-between gap-3 sm:bottom-5 sm:left-5 sm:right-5">
+                  <div class="rounded-2xl bg-cream/95 px-4 py-3 shadow-sm backdrop-blur">
+                    <p class="text-[9px] font-semibold uppercase tracking-[0.22em] text-clay">
+                      Proyecto
+                    </p>
+                    <p class="mt-1 font-display text-sm font-bold leading-none">
+                      Casa Almagro
+                    </p>
+                    <p class="mt-1 text-[11px] text-ink/65">
+                      Madrid · 120 m²
+                    </p>
+                  </div>
+                  <span
+                    class="hidden rounded-full bg-cream/95 px-3 py-2 text-[10px] font-semibold uppercase tracking-widest text-ink/70 sm:block">2025</span>
+                </figcaption>
+              </figure>
+
+              <!-- Valoración flotante -->
+              <div
+                class="absolute -left-2 top-6 z-10 rounded-2xl bg-cream/95 p-3.5 shadow-soft backdrop-blur sm:-left-8 sm:top-10 sm:p-4">
+                <div class="flex gap-0.5 text-clay" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" fill="currentColor" class="h-3 w-3">
+                    <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20" fill="currentColor" class="h-3 w-3">
+                    <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20" fill="currentColor" class="h-3 w-3">
+                    <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20" fill="currentColor" class="h-3 w-3">
+                    <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                  </svg>
+                  <svg viewBox="0 0 20 20" fill="currentColor" class="h-3 w-3">
+                    <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                  </svg>
+                </div>
+                <p class="mt-1.5 font-display text-lg font-bold leading-none">
+                  4,9
+                  <span class="text-xs font-normal text-ink/65">/ 5</span>
+                </p>
+                <p class="mt-1 text-[9px] uppercase tracking-[0.18em] text-ink/65">
+                  64 reseñas
+                </p>
+              </div>
+
+              <!-- Insignia giratoria -->
+              <div class="absolute -bottom-7 -right-2 z-10 h-24 w-24 sm:-bottom-8 sm:-right-4 sm:h-28 sm:w-28">
+                <div class="relative h-full w-full rounded-full bg-clay shadow-[0_20px_40px_-18px_rgba(178,83,44,.9)]">
+                  <svg class="badge-spin absolute inset-0 h-full w-full" viewBox="0 0 100 100" aria-hidden="true">
+                    <defs>
+                      <path id="badge-circle" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0" />
+                    </defs>
+                    <text fill="#FAF6EF" font-size="7.6" font-weight="600" letter-spacing="1.5"
+                      style="text-transform: uppercase">
+                      <textPath href="#badge-circle">
+                        Diseño con alma · Interiorismo ·
+                      </textPath>
+                    </text>
+                  </svg>
+                  <span class="absolute inset-0 grid place-items-center">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"
+                      stroke-linejoin="round" class="h-6 w-6 text-cream" aria-hidden="true">
+                      <path d="M7 17 17 7M8 7h9v9" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cifras -->
+        <div
+          class="reveal mt-16 grid grid-cols-2 gap-y-8 border-y border-ink/10 py-8 sm:mt-20 sm:grid-cols-4 sm:divide-x sm:divide-ink/10">
+          <div class="sm:px-6">
+            <p class="font-display text-3xl font-bold sm:text-4xl">+12</p>
+            <p class="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-ink/65">
+              Años de estudio
+            </p>
+          </div>
+          <div class="sm:px-6">
+            <p class="font-display text-3xl font-bold sm:text-4xl">+180</p>
+            <p class="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-ink/65">
+              Proyectos entregados
+            </p>
+          </div>
+          <div class="sm:px-6">
+            <p class="font-display text-3xl font-bold sm:text-4xl">4,9/5</p>
+            <p class="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-ink/65">
+              Valoración media
+            </p>
+          </div>
+          <div class="sm:px-6">
+            <p class="font-display text-3xl font-bold sm:text-4xl">100%</p>
+            <p class="mt-1.5 text-[10px] uppercase tracking-[0.16em] text-ink/65">
+              Diseño a medida
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="scroll-mt-24 bg-sand/70 py-16 sm:py-20 lg:py-24">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between sm:gap-10">
+          <div class="max-w-xl">
+            <p class="eyebrow reveal">Qué hago</p>
+            <h2
+              class="reveal mt-4 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-5xl">
+              Un acompañamiento de principio a fin.
+            </h2>
+          </div>
+          <p class="reveal max-w-sm text-sm leading-relaxed text-ink/65" data-delay="1">
+            Cada proyecto es distinto. Por eso adapto el servicio a tu casa,
+            tu ritmo y tu presupuesto, con un único interlocutor y decisiones
+            claras.
+          </p>
+        </div>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+          <a href="#contacto"
+            class="reveal group flex flex-col rounded-[1.75rem] border border-ink/[0.06] bg-cream/85 p-6 transition duration-300 hover:-translate-y-1 hover:bg-cream hover:shadow-soft">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-clay/10 text-clay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-9.5Z" />
+                <path d="M9.5 21v-6.5h5V21" />
+              </svg>
+            </span>
+            <h3 class="mt-6 font-display text-lg font-semibold">
+              Interiorismo residencial
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Proyectos integrales para vivir mejor: distribución, materiales,
+              luz y mobiliario.
+            </p>
+            <span
+              class="mt-6 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-clay">
+              Saber más
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="#contacto"
+            class="reveal group flex flex-col rounded-[1.75rem] border border-ink/[0.06] bg-cream/85 p-6 transition duration-300 hover:-translate-y-1 hover:bg-cream hover:shadow-soft"
+            data-delay="1">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-clay/10 text-clay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M3 21h18M6 21V7l6-4 6 4v14" />
+                <path d="M9.5 11h5M9.5 15h5M12 8v10" />
+              </svg>
+            </span>
+            <h3 class="mt-6 font-display text-lg font-semibold">
+              Reformas integrales
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Coordinación de obra y oficios con un único interlocutor y un
+              resultado sin sorpresas.
+            </p>
+            <span
+              class="mt-6 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-clay">
+              Saber más
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="#contacto"
+            class="reveal group flex flex-col rounded-[1.75rem] border border-ink/[0.06] bg-cream/85 p-6 transition duration-300 hover:-translate-y-1 hover:bg-cream hover:shadow-soft"
+            data-delay="2">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-clay/10 text-clay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M5 11V7a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4" />
+                <path d="M5 11a2 2 0 0 0-2 2v4h18v-4a2 2 0 0 0-2-2H5Z" />
+                <path d="M4 17v3M20 17v3M8 17h8" />
+              </svg>
+            </span>
+            <h3 class="mt-6 font-display text-lg font-semibold">
+              Home staging
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Preparamos y vestimos tu vivienda para que enamore desde la
+              primera visita.
+            </p>
+            <span
+              class="mt-6 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-clay">
+              Saber más
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
+
+          <a href="#contacto"
+            class="reveal group flex flex-col rounded-[1.75rem] border border-ink/[0.06] bg-cream/85 p-6 transition duration-300 hover:-translate-y-1 hover:bg-cream hover:shadow-soft"
+            data-delay="3">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-clay/10 text-clay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" class="h-5 w-5" aria-hidden="true">
+                <path d="M8 10h8m-8 4h5m-7.5 5.5L3 21V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-2.5 2.5Z" />
+              </svg>
+            </span>
+            <h3 class="mt-6 font-display text-lg font-semibold">
+              Asesoría online
+            </h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Una sesión para desbloquear tu espacio con un plan de acción
+              claro y realista.
+            </p>
+            <span
+              class="mt-6 inline-flex items-center gap-2 text-[10px] font-semibold uppercase tracking-[0.16em] text-clay">
+              Saber más
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4 transition group-hover:translate-x-1" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee select-none border-y border-cream/10 bg-ink py-4 text-cream" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="flex shrink-0 items-center gap-8 pr-8">
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Calidez</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Funcionalidad</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Luz natural</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Materiales nobles</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Detalle</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Armonía</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+        </div>
+        <div class="flex shrink-0 items-center gap-8 pr-8">
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Calidez</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Funcionalidad</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Luz natural</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Materiales nobles</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Detalle</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+          <span class="text-[11px] font-medium uppercase tracking-[0.32em] text-cream/80">Armonía</span>
+          <span class="h-1.5 w-1.5 rounded-full bg-clay"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Estudio -->
+    <section id="estudio" class="scroll-mt-24 py-20 lg:py-28">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
+          <div class="relative lg:col-span-5">
+            <figure class="reveal aspect-[4/5] overflow-hidden rounded-[2rem] bg-linen">
+              <img src="assets/img/designer.jpg" alt="Retrato de Lía Ferrer, diseñadora de interiores"
+                class="h-full w-full object-cover object-center" loading="lazy" />
+            </figure>
+
+            <figure
+              class="reveal absolute -bottom-8 right-0 hidden aspect-square w-44 overflow-hidden rounded-2xl border-[6px] border-cream shadow-soft sm:block lg:-right-8 lg:w-52"
+              data-delay="1">
+              <img src="assets/img/detail.jpg" alt="Jarras de cerámica artesanal en tonos arena"
+                class="h-full w-full object-cover" loading="lazy" />
+            </figure>
+
+            <div class="reveal absolute -left-3 top-6 rounded-2xl bg-ink px-5 py-4 text-cream shadow-soft sm:-left-6">
+              <p class="font-display text-2xl font-bold leading-none">12+</p>
+              <p class="mt-1.5 text-[9px] uppercase leading-relaxed tracking-[0.18em] text-cream/55">
+                Años creando<br />hogares
+              </p>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 lg:col-start-7">
+            <p class="eyebrow reveal">El estudio</p>
+            <h2
+              class="reveal mt-5 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-[2.9rem]">
+              Hola, soy Lía. Diseño hogares que se sienten
+              <span class="font-serif font-normal italic text-clay">vividos.</span>
+            </h2>
+
+            <p class="reveal mt-6 text-sm leading-relaxed text-ink/65 sm:text-base">
+              Llevo más de doce años acompañando a familias y a sus casas. Mi
+              trabajo empieza escuchando: cómo vives, qué te hace sentir bien
+              y qué necesitas que cambie. A partir de ahí, todo lo demás —la
+              distribución, la luz, los materiales— tiene sentido.
+            </p>
+            <p class="reveal mt-4 text-sm leading-relaxed text-ink/65 sm:text-base" data-delay="1">
+              Trabajo con una paleta cálida y atemporal, materiales nobles y
+              piezas que envejecen bien. Huyo de las tendencias efímeras y de
+              los espacios que solo se miran: quiero hogares que se disfrutan
+              cada día.
+            </p>
+
+            <ul class="reveal mt-7 space-y-3" data-delay="2">
+              <li class="flex items-start gap-3 text-sm text-ink/75">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-clay/10 text-clay">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" class="h-3 w-3" aria-hidden="true">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </span>
+                Proyectos residenciales llave en mano
+              </li>
+              <li class="flex items-start gap-3 text-sm text-ink/75">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-clay/10 text-clay">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" class="h-3 w-3" aria-hidden="true">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </span>
+                Diseño de mobiliario y carpintería a medida
+              </li>
+              <li class="flex items-start gap-3 text-sm text-ink/75">
+                <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-clay/10 text-clay">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" class="h-3 w-3" aria-hidden="true">
+                    <path d="m5 12 4 4L19 6" />
+                  </svg>
+                </span>
+                Dirección de obra y styling final
+              </li>
+            </ul>
+
+            <div class="reveal mt-9 flex flex-wrap items-center gap-5" data-delay="3">
+              <a href="#contacto" class="btn btn-primary btn-sm">
+                Trabajemos juntos
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+              <p class="font-serif text-2xl italic text-ink/65">Lía Ferrer</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section id="proyectos" class="scroll-mt-24 pb-20 lg:pb-28">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">
+          <div class="max-w-2xl">
+            <p class="eyebrow reveal">Portafolio</p>
+            <h2
+              class="reveal mt-4 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-5xl">
+              Últimos proyectos<span class="text-clay">.</span>
+            </h2>
+          </div>
+          <p class="reveal max-w-sm text-sm leading-relaxed text-ink/65" data-delay="1">
+            Una selección de hogares reales, con sus historias y sus
+            detalles. Cada uno empieza con una conversación y termina con una
+            casa que se siente propia.
+          </p>
+        </div>
+
+        <div class="reveal mt-8 flex flex-wrap gap-2" role="group" aria-label="Filtrar proyectos por estancia">
+          <button type="button" class="filter-btn is-active" data-filter="todos" aria-pressed="true">
+            Todos
+          </button>
+          <button type="button" class="filter-btn" data-filter="salon" aria-pressed="false">
+            Salón
+          </button>
+          <button type="button" class="filter-btn" data-filter="cocina" aria-pressed="false">
+            Cocina
+          </button>
+          <button type="button" class="filter-btn" data-filter="dormitorio" aria-pressed="false">
+            Dormitorio
+          </button>
+          <button type="button" class="filter-btn" data-filter="bano" aria-pressed="false">
+            Baño
+          </button>
+        </div>
+
+        <div class="mt-8 grid gap-4 md:grid-cols-12">
+          <!-- Casa Almagro -->
+          <button type="button"
+            class="project-item group relative h-[330px] w-full overflow-hidden rounded-[1.75rem] text-left sm:h-[420px] md:col-span-7"
+            data-category="salon" data-project="almagro"
+            aria-label="Salón. Casa Almagro. Madrid · 2025 · 120 m². Ver detalles del proyecto">
+            <img src="assets/img/project-salon.jpg"
+              alt="Salón de Casa Almagro con sofá crema, alfombra terracota y decoración de ratán"
+              class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+              loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true">
+            </div>
+            <span
+              class="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-ink/70 backdrop-blur sm:left-5 sm:top-5">Salón</span>
+            <div
+              class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 text-cream sm:inset-x-5 sm:bottom-5">
+              <div>
+                <p class="font-display text-xl font-semibold sm:text-2xl">
+                  Casa Almagro
+                </p>
+                <p class="mt-1 text-[11px] text-cream/65">
+                  Madrid · 2025 · 120 m²
+                </p>
+              </div>
+              <span
+                class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream text-ink transition duration-300 group-hover:bg-clay group-hover:text-cream">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <!-- Ático Malasaña -->
+          <button type="button"
+            class="project-item group relative h-[330px] w-full overflow-hidden rounded-[1.75rem] text-left sm:h-[420px] md:col-span-5"
+            data-category="cocina" data-project="malasana"
+            aria-label="Cocina. Ático Malasaña. Madrid · 2024 · 95 m². Ver detalles del proyecto">
+            <img src="assets/img/project-cocina.jpg"
+              alt="Cocina del ático Malasaña con isla de madera y lámparas colgantes"
+              class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+              loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true">
+            </div>
+            <span
+              class="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-ink/70 backdrop-blur sm:left-5 sm:top-5">Cocina</span>
+            <div
+              class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 text-cream sm:inset-x-5 sm:bottom-5">
+              <div>
+                <p class="font-display text-xl font-semibold sm:text-2xl">
+                  Ático Malasaña
+                </p>
+                <p class="mt-1 text-[11px] text-cream/65">
+                  Madrid · 2024 · 95 m²
+                </p>
+              </div>
+              <span
+                class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream text-ink transition duration-300 group-hover:bg-clay group-hover:text-cream">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <!-- Villa Alella -->
+          <button type="button"
+            class="project-item group relative h-[330px] w-full overflow-hidden rounded-[1.75rem] text-left sm:h-[420px] md:col-span-5"
+            data-category="dormitorio" data-project="alella"
+            aria-label="Dormitorio. Villa Alella. Barcelona · 2024 · 140 m². Ver detalles del proyecto">
+            <img src="assets/img/project-dormitorio.jpg"
+              alt="Dormitorio de Villa Alella con cabecero de madera y cojines terracota"
+              class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+              loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true">
+            </div>
+            <span
+              class="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-ink/70 backdrop-blur sm:left-5 sm:top-5">Dormitorio</span>
+            <div
+              class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 text-cream sm:inset-x-5 sm:bottom-5">
+              <div>
+                <p class="font-display text-xl font-semibold sm:text-2xl">
+                  Villa Alella
+                </p>
+                <p class="mt-1 text-[11px] text-cream/65">
+                  Barcelona · 2024 · 140 m²
+                </p>
+              </div>
+              <span
+                class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream text-ink transition duration-300 group-hover:bg-clay group-hover:text-cream">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <!-- Casa Serena -->
+          <button type="button"
+            class="project-item group relative h-[330px] w-full overflow-hidden rounded-[1.75rem] text-left sm:h-[420px] md:col-span-7"
+            data-category="bano" data-project="serena"
+            aria-label="Baño. Casa Serena. Ibiza · 2023 · 85 m². Ver detalles del proyecto">
+            <img src="assets/img/project-bano.jpg"
+              alt="Baño de Casa Serena con mueble de roble claro, lavabo de piedra negra y pared verde salvia"
+              class="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-105"
+              loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true">
+            </div>
+            <span
+              class="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-ink/70 backdrop-blur sm:left-5 sm:top-5">Baño</span>
+            <div
+              class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 text-cream sm:inset-x-5 sm:bottom-5">
+              <div>
+                <p class="font-display text-xl font-semibold sm:text-2xl">
+                  Casa Serena
+                </p>
+                <p class="mt-1 text-[11px] text-cream/65">
+                  Ibiza · 2023 · 85 m²
+                </p>
+              </div>
+              <span
+                class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream text-ink transition duration-300 group-hover:bg-clay group-hover:text-cream">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <!-- Casa Olivo -->
+          <button type="button"
+            class="project-item group relative h-[330px] w-full overflow-hidden rounded-[1.75rem] text-left sm:h-[420px] md:col-span-6"
+            data-category="dormitorio" data-project="olivo"
+            aria-label="Dormitorio. Casa Olivo. Valencia · 2025 · 110 m². Ver detalles del proyecto">
+            <img src="assets/img/project-olivo.jpg"
+              alt="Dormitorio de Casa Olivo con biombo de ratán, ropa de cama terracota y cestas de mimbre"
+              class="h-full w-full object-cover object-[center_62%] transition duration-700 ease-out group-hover:scale-105"
+              loading="lazy" />
+            <div class="absolute inset-0 bg-gradient-to-t from-ink/85 via-ink/10 to-transparent" aria-hidden="true">
+            </div>
+            <span
+              class="absolute left-4 top-4 rounded-full bg-cream/90 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.16em] text-ink/70 backdrop-blur sm:left-5 sm:top-5">Dormitorio</span>
+            <div
+              class="absolute inset-x-4 bottom-4 flex items-end justify-between gap-3 text-cream sm:inset-x-5 sm:bottom-5">
+              <div>
+                <p class="font-display text-xl font-semibold sm:text-2xl">
+                  Casa Olivo
+                </p>
+                <p class="mt-1 text-[11px] text-cream/65">
+                  Valencia · 2025 · 110 m²
+                </p>
+              </div>
+              <span
+                class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream text-ink transition duration-300 group-hover:bg-clay group-hover:text-cream">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg>
+              </span>
+            </div>
+          </button>
+
+          <!-- CTA -->
+          <div id="project-cta"
+            class="relative flex h-[330px] flex-col justify-between overflow-hidden rounded-[1.75rem] bg-clay p-7 text-cream sm:h-[420px] md:col-span-6">
+            <div class="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full border border-cream/20"
+              aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -bottom-24 -left-10 h-64 w-64 rounded-full bg-clay-dark/50"
+              aria-hidden="true"></div>
+            <p class="relative text-[10px] font-semibold uppercase tracking-[0.24em] text-cream">
+              Tu proyecto
+            </p>
+            <div class="relative">
+              <p class="font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl">
+                Tu casa puede ser<br />el próximo proyecto.
+              </p>
+              <a href="#contacto"
+                class="mt-6 inline-flex items-center gap-2 rounded-full bg-cream px-5 py-3 text-sm font-medium text-ink transition hover:bg-sand">
+                Cuéntame tu idea
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proyecto destacado -->
+    <section class="pb-20 lg:pb-28">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="group relative overflow-hidden rounded-[2rem] bg-ink sm:rounded-[2.5rem]">
+          <img src="assets/img/featured.jpg" alt="Salón de Casa Lume con lámparas de ratán, sofá y cojines terracota"
+            class="absolute inset-0 h-full w-full object-cover opacity-90 transition duration-[1200ms] ease-out group-hover:scale-[1.03]"
+            loading="lazy" />
+          <div class="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/55 to-ink/10" aria-hidden="true"></div>
+
+          <div
+            class="relative flex min-h-[520px] flex-col justify-end p-7 sm:min-h-[560px] sm:p-12 lg:max-w-2xl lg:justify-center">
+            <p class="eyebrow on-dark">Proyecto destacado · 2025</p>
+            <h2
+              class="mt-5 font-display text-4xl font-extrabold uppercase leading-none tracking-[-0.03em] text-cream sm:text-5xl lg:text-6xl">
+              Casa Lume
+            </h2>
+            <p class="mt-4 max-w-md text-sm leading-relaxed text-cream/75 sm:text-base">
+              Un refugio de otoño en la sierra de Madrid. Luz recuperada,
+              piezas vintage y textiles que invitan a quedarse. Una reforma
+              integral pensada para vivir despacio.
+            </p>
+            <div class="mt-6 flex flex-wrap gap-2">
+              <span
+                class="rounded-full border border-cream/25 px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-cream/75">Reforma
+                integral</span>
+              <span
+                class="rounded-full border border-cream/25 px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-cream/75">180
+                m²</span>
+              <span
+                class="rounded-full border border-cream/25 px-3 py-1.5 text-[9px] uppercase tracking-[0.16em] text-cream/75">Sierra
+                de Madrid</span>
+            </div>
+            <button type="button" data-project="lume" class="btn btn-light mt-8 w-fit">
+              Descubrir el proyecto
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+          </div>
+
+          <div
+            class="absolute bottom-8 right-8 hidden w-44 rounded-2xl bg-cream/95 p-5 shadow-soft backdrop-blur lg:block">
+            <p class="text-[9px] uppercase tracking-[0.18em] text-ink/65">
+              Superficie
+            </p>
+            <p class="mt-1 font-display text-2xl font-bold">180 m²</p>
+            <div class="mt-3 h-px bg-ink/10"></div>
+            <p class="mt-3 text-[11px] leading-relaxed text-ink/60">
+              Reforma integral<br />Sierra de Madrid
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proceso -->
+    <section id="proceso" class="scroll-mt-24 pb-20 lg:pb-28">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="max-w-2xl">
+          <p class="eyebrow reveal">El proceso</p>
+          <h2
+            class="reveal mt-4 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-5xl">
+            Así trabajamos juntos.
+          </h2>
+          <p class="reveal mt-4 text-sm leading-relaxed text-ink/65 sm:text-base">
+            Un camino claro, sin sorpresas y a tu ritmo. Tú disfrutas del
+            proceso; yo me encargo de que todo encaje.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-9 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="reveal border-t border-ink/15 pt-6">
+            <span class="font-display text-4xl font-bold text-clay/80">01</span>
+            <h3 class="mt-4 font-display text-lg font-semibold">Escucha</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Empezamos con una conversación y una visita. Quiero entender
+              cómo vives, qué te gusta y qué te molesta de tu casa hoy.
+            </p>
+          </div>
+          <div class="reveal border-t border-ink/15 pt-6" data-delay="1">
+            <span class="font-display text-4xl font-bold text-clay/80">02</span>
+            <h3 class="mt-4 font-display text-lg font-semibold">Concepto</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Traduzco todo eso en una propuesta: distribución, materiales,
+              paleta, iluminación y mobiliario. Nada se deja al azar.
+            </p>
+          </div>
+          <div class="reveal border-t border-ink/15 pt-6" data-delay="2">
+            <span class="font-display text-4xl font-bold text-clay/80">03</span>
+            <h3 class="mt-4 font-display text-lg font-semibold">Ejecución</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Coordino proveedores y obra, reviso calidades y resuelvo
+              imprevistos. Tú solo ves cómo avanza tu casa.
+            </p>
+          </div>
+          <div class="reveal border-t border-ink/15 pt-6" data-delay="3">
+            <span class="font-display text-4xl font-bold text-clay/80">04</span>
+            <h3 class="mt-4 font-display text-lg font-semibold">Entrega</h3>
+            <p class="mt-2 text-sm leading-relaxed text-ink/65">
+              Llegamos al último detalle: styling, textiles y luz. Te entrego
+              un hogar listo para vivir, no una foto de revista.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios" class="scroll-mt-24 bg-sand/70 py-20 lg:py-28">
+      <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+        <div class="mx-auto max-w-2xl text-center">
+          <p class="eyebrow reveal">Testimonios</p>
+          <h2
+            class="reveal mt-4 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-5xl">
+            Hogares felices,<br class="hidden sm:block" />
+            palabras sinceras.
+          </h2>
+        </div>
+
+        <div id="testimonial-slider" class="relative mx-auto mt-12 max-w-4xl">
+          <div class="overflow-hidden rounded-[2rem] bg-cream shadow-soft">
+            <div id="testimonial-track" class="flex" aria-roledescription="carrusel"
+              aria-label="Testimonios de clientes">
+              <!-- Testimonio 1 -->
+              <div class="testimonial-slide p-7 sm:p-12 lg:p-14" aria-hidden="false">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex gap-0.5 text-clay" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                  </div>
+                  <span class="font-serif text-5xl italic leading-none text-clay/30" aria-hidden="true">”</span>
+                </div>
+                <blockquote class="mt-6 font-serif text-2xl leading-snug text-ink/85 sm:text-[2rem]">
+                  “Lía entendió cómo vivimos antes de que supiéramos
+                  explicarlo. Ahora cada rincón tiene sentido.”
+                </blockquote>
+                <div class="mt-8 flex items-center gap-4">
+                  <span
+                    class="grid h-11 w-11 place-items-center rounded-full bg-clay/15 text-[11px] font-semibold text-clay-dark"
+                    aria-hidden="true">MJ</span>
+                  <div>
+                    <p class="font-display text-sm font-semibold">
+                      Marta &amp; Javi
+                    </p>
+                    <p class="mt-0.5 text-xs text-ink/65">
+                      Casa Almagro · Madrid
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Testimonio 2 -->
+              <div class="testimonial-slide p-7 sm:p-12 lg:p-14" aria-hidden="true">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex gap-0.5 text-clay" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                  </div>
+                  <span class="font-serif text-5xl italic leading-none text-clay/30" aria-hidden="true">”</span>
+                </div>
+                <blockquote class="mt-6 font-serif text-2xl leading-snug text-ink/85 sm:text-[2rem]">
+                  “Reformar daba vértigo. Ella convirtió el proceso en algo
+                  emocionante, claro y sin sorpresas.”
+                </blockquote>
+                <div class="mt-8 flex items-center gap-4">
+                  <span
+                    class="grid h-11 w-11 place-items-center rounded-full bg-ink/10 text-[11px] font-semibold text-ink/70"
+                    aria-hidden="true">CN</span>
+                  <div>
+                    <p class="font-display text-sm font-semibold">
+                      Clara Núñez
+                    </p>
+                    <p class="mt-0.5 text-xs text-ink/65">
+                      Ático Malasaña · Madrid
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Testimonio 3 -->
+              <div class="testimonial-slide p-7 sm:p-12 lg:p-14" aria-hidden="true">
+                <div class="flex items-start justify-between gap-4">
+                  <div class="flex gap-0.5 text-clay" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                    <svg viewBox="0 0 20 20" fill="currentColor" class="h-4 w-4">
+                      <path d="M10 1.6l2.47 5 5.53.8-4 3.9.94 5.5L10 14.2l-4.94 2.6.94-5.5-4-3.9 5.53-.8 2.47-5z" />
+                    </svg>
+                  </div>
+                  <span class="font-serif text-5xl italic leading-none text-clay/30" aria-hidden="true">”</span>
+                </div>
+                <blockquote class="mt-6 font-serif text-2xl leading-snug text-ink/85 sm:text-[2rem]">
+                  “El resultado es un hogar que abraza. Los materiales, la luz,
+                  los detalles… todo encaja.”
+                </blockquote>
+                <div class="mt-8 flex items-center gap-4">
+                  <span
+                    class="grid h-11 w-11 place-items-center rounded-full bg-sand text-[11px] font-semibold text-ink/70"
+                    aria-hidden="true">FR</span>
+                  <div>
+                    <p class="font-display text-sm font-semibold">
+                      Familia Roig
+                    </p>
+                    <p class="mt-0.5 text-xs text-ink/65">
+                      Villa Alella · Barcelona
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 flex items-center justify-between">
+            <div id="testimonial-dots" class="flex items-center gap-2"></div>
+            <div class="flex gap-2">
+              <button id="testimonial-prev" type="button"
+                class="grid h-10 w-10 place-items-center rounded-full border border-ink/15 text-ink transition hover:border-ink hover:bg-ink hover:text-cream"
+                aria-label="Testimonio anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M19 12H5M11 18l-6-6 6-6" />
+                </svg>
+              </button>
+              <button id="testimonial-next" type="button"
+                class="grid h-10 w-10 place-items-center rounded-full border border-ink/15 text-ink transition hover:border-ink hover:bg-ink hover:text-cream"
+                aria-label="Siguiente testimonio">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="relative scroll-mt-24 overflow-hidden bg-clay py-20 text-cream lg:py-28">
+      <div class="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full border border-cream/10"
+        aria-hidden="true"></div>
+      <div class="pointer-events-none absolute -bottom-40 -left-24 h-[28rem] w-[28rem] rounded-full bg-clay-dark/40"
+        aria-hidden="true"></div>
+
+      <div class="relative mx-auto grid max-w-[1240px] gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:items-start lg:gap-16">
+        <div>
+          <p class="eyebrow on-dark">Hablemos</p>
+          <h2
+            class="mt-5 font-display text-3xl font-bold leading-[1.05] tracking-[-0.02em] sm:text-4xl lg:text-[3.2rem]">
+            ¿Empezamos a imaginar
+            <span class="font-serif font-normal italic">tu hogar?</span>
+          </h2>
+          <p class="mt-5 max-w-md text-sm leading-relaxed text-cream sm:text-base">
+            Cuéntame qué tienes en mente, en qué punto estás y cómo te
+            gustaría vivir tu casa. Respondo personalmente en menos de 48
+            horas.
+          </p>
+
+          <ul class="mt-9 space-y-4 text-sm text-cream">
+            <li class="flex items-center gap-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream/10">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <rect x="3" y="5" width="18" height="14" rx="2" />
+                  <path d="m3 7 9 6 9-6" />
+                </svg>
+              </span>
+              <a href="mailto:hola@liaferrer.es" class="transition hover:text-cream">hola@liaferrer.es</a>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream/10">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path
+                    d="M6.5 3h3l1.5 4.5-2 1.5a13.5 13.5 0 0 0 6 6l1.5-2 4.5 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z" />
+                </svg>
+              </span>
+              <a href="tel:+34600123456" class="transition hover:text-cream">+34 600 123 456</a>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream/10">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z" />
+                  <circle cx="12" cy="10" r="2.5" />
+                </svg>
+              </span>
+              <span>Calle de la Piedad 12, 28014 Madrid</span>
+            </li>
+            <li class="flex items-center gap-4">
+              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-cream/10">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9" />
+                  <path d="M12 7v5l3 2" />
+                </svg>
+              </span>
+              <span>Lunes a viernes · 9:00 – 18:00</span>
+            </li>
+          </ul>
+
+          <div class="mt-9 flex items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+              class="grid h-10 w-10 place-items-center rounded-full border border-cream/20 text-cream/80 transition hover:border-cream hover:bg-cream hover:text-clay"
+              aria-label="Instagram de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="h-4 w-4"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://www.pinterest.com/" target="_blank" rel="noopener"
+              class="grid h-10 w-10 place-items-center rounded-full border border-cream/20 text-cream/80 transition hover:border-cream hover:bg-cream hover:text-clay"
+              aria-label="Pinterest de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+                <path
+                  d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.8-.01-1.75.2-2.61l1.2-5.1s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.28.65 1.28 1.42 0 .87-.55 2.16-.84 3.36-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.64 0-2.42-1.74-4.12-4.23-4.12-2.88 0-4.57 2.16-4.57 4.4 0 .87.34 1.8.76 2.31.08.1.09.19.07.29l-.29 1.15c-.05.19-.15.23-.35.14-1.3-.6-2.11-2.5-2.11-4.02 0-3.27 2.38-6.28 6.86-6.28 3.6 0 6.4 2.57 6.4 6 0 3.58-2.26 6.46-5.39 6.46-1.05 0-2.04-.55-2.38-1.2l-.65 2.47c-.23.9-.86 2.02-1.28 2.7A10 10 0 1 0 12 2Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"
+              class="grid h-10 w-10 place-items-center rounded-full border border-cream/20 text-cream/80 transition hover:border-cream hover:bg-cream hover:text-clay"
+              aria-label="LinkedIn de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+                <path
+                  d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.66c0-1.35-.02-3.09-1.9-3.09-1.9 0-2.19 1.47-2.19 2.99V21H10V9Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Formulario -->
+        <div class="rounded-[2rem] bg-cream p-6 text-ink shadow-[0_40px_80px_-40px_rgba(28,25,23,.55)] sm:p-8">
+          <h3 class="font-display text-2xl font-bold">
+            Cuéntame tu proyecto
+          </h3>
+          <p class="mt-1.5 text-sm text-ink/65">
+            Los campos marcados con * son obligatorios.
+          </p>
+
+          <form id="contact-form" class="mt-6 space-y-4" novalidate>
+            <div class="grid gap-4 sm:grid-cols-2">
+              <div>
+                <label class="field-label" for="name">Nombre *</label>
+                <input class="field-input" type="text" id="name" name="name" autocomplete="name" placeholder="Tu nombre"
+                  aria-describedby="name-error" required />
+                <p id="name-error" class="mt-1.5 hidden text-xs text-red-700"></p>
+              </div>
+              <div>
+                <label class="field-label" for="email">Email *</label>
+                <input class="field-input" type="email" id="email" name="email" autocomplete="email"
+                  placeholder="tu@email.com" aria-describedby="email-error" required />
+                <p id="email-error" class="mt-1.5 hidden text-xs text-red-700"></p>
+              </div>
+            </div>
+
+            <div>
+              <label class="field-label" for="project-type">Tipo de proyecto</label>
+              <select class="field-input" id="project-type" name="project-type">
+                <option>Interiorismo residencial</option>
+                <option>Reforma integral</option>
+                <option>Home staging</option>
+                <option>Asesoría online</option>
+                <option>Todavía no lo sé</option>
+              </select>
+            </div>
+
+            <div>
+              <label class="field-label" for="message">Cuéntame un poco más *</label>
+              <textarea class="field-input" id="message" name="message" rows="4"
+                placeholder="Tipo de vivienda, metros, ciudad y qué te gustaría cambiar…"
+                aria-describedby="message-error" required></textarea>
+              <p id="message-error" class="mt-1.5 hidden text-xs text-red-700"></p>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-full">
+              Enviar mensaje
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </button>
+
+            <p class="text-center text-[11px] leading-relaxed text-ink/65">
+              Al enviar aceptas nuestra
+              <a href="#" class="underline underline-offset-2 hover:text-ink">política de privacidad</a>.
+            </p>
+          </form>
+
+          <div id="form-success" class="hidden rounded-2xl bg-sand/60 p-6 text-center sm:p-8" role="status"
+            tabindex="-1">
+            <span class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-clay/10 text-clay">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round" class="h-6 w-6" aria-hidden="true">
+                <path d="m5 12 4 4L19 6" />
+              </svg>
+            </span>
+            <h4 class="mt-4 font-display text-2xl font-bold">
+              Gracias, <span id="success-name">Lía</span>.
+            </h4>
+            <p class="mt-2 text-sm leading-relaxed text-ink/60">
+              He recibido tu mensaje. Te escribiré en menos de 48 horas para
+              hablar de tu proyecto con calma.
+            </p>
+            <button type="button" id="form-reset" class="btn btn-outline mt-6">
+              Enviar otra consulta
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-ink py-14 text-cream">
+    <div class="mx-auto max-w-[1240px] px-5 sm:px-8">
+      <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <a href="#inicio" class="flex items-center gap-3" aria-label="Lía Ferrer Interiorismo, volver al inicio">
+            <span class="grid h-10 w-10 place-items-center rounded-xl bg-clay text-cream">
+              <svg viewBox="0 0 32 32" fill="none" class="h-6 w-6" aria-hidden="true">
+                <path d="M4.5 27V13.5L16 4.5l11.5 9V27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <path d="M12 27v-7.5a4 4 0 0 1 8 0V27" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </span>
+            <span class="leading-none">
+              <span class="block font-display text-lg font-extrabold tracking-[-0.02em]">LÍA FERRER</span>
+              <span
+                class="mt-1 block text-[9px] font-medium uppercase tracking-[0.3em] text-cream/60">Interiorismo</span>
+            </span>
+          </a>
+          <p class="mt-5 max-w-xs text-sm leading-relaxed text-cream/65">
+            Hogares cálidos, funcionales y con alma. Diseño a medida desde
+            Madrid para toda España.
+          </p>
+          <div class="mt-6 flex items-center gap-3">
+            <a href="https://www.instagram.com/" target="_blank" rel="noopener"
+              class="grid h-9 w-9 place-items-center rounded-full border border-cream/15 text-cream/70 transition hover:border-clay hover:bg-clay hover:text-cream"
+              aria-label="Instagram de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" class="h-4 w-4"
+                aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="17.2" cy="6.8" r="0.8" fill="currentColor" stroke="none" />
+              </svg>
+            </a>
+            <a href="https://www.pinterest.com/" target="_blank" rel="noopener"
+              class="grid h-9 w-9 place-items-center rounded-full border border-cream/15 text-cream/70 transition hover:border-clay hover:bg-clay hover:text-cream"
+              aria-label="Pinterest de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+                <path
+                  d="M12 2a10 10 0 0 0-3.65 19.31c-.05-.8-.01-1.75.2-2.61l1.2-5.1s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.28.65 1.28 1.42 0 .87-.55 2.16-.84 3.36-.24 1.01.5 1.83 1.5 1.83 1.8 0 3.19-1.9 3.19-4.64 0-2.42-1.74-4.12-4.23-4.12-2.88 0-4.57 2.16-4.57 4.4 0 .87.34 1.8.76 2.31.08.1.09.19.07.29l-.29 1.15c-.05.19-.15.23-.35.14-1.3-.6-2.11-2.5-2.11-4.02 0-3.27 2.38-6.28 6.86-6.28 3.6 0 6.4 2.57 6.4 6 0 3.58-2.26 6.46-5.39 6.46-1.05 0-2.04-.55-2.38-1.2l-.65 2.47c-.23.9-.86 2.02-1.28 2.7A10 10 0 1 0 12 2Z" />
+              </svg>
+            </a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener"
+              class="grid h-9 w-9 place-items-center rounded-full border border-cream/15 text-cream/70 transition hover:border-clay hover:bg-clay hover:text-cream"
+              aria-label="LinkedIn de Lía Ferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" class="h-4 w-4" aria-hidden="true">
+                <path
+                  d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.66c0-1.35-.02-3.09-1.9-3.09-1.9 0-2.19 1.47-2.19 2.99V21H10V9Z" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2 lg:col-start-7">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-cream/60">
+            Explorar
+          </p>
+          <ul class="mt-4 space-y-2.5 text-sm text-cream/65">
+            <li><a href="#inicio" class="transition hover:text-cream">Inicio</a></li>
+            <li><a href="#estudio" class="transition hover:text-cream">Estudio</a></li>
+            <li><a href="#servicios" class="transition hover:text-cream">Servicios</a></li>
+            <li><a href="#proyectos" class="transition hover:text-cream">Proyectos</a></li>
+            <li><a href="#contacto" class="transition hover:text-cream">Contacto</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-3 lg:col-start-10">
+          <p class="text-[10px] font-semibold uppercase tracking-[0.22em] text-cream/60">
+            Contacto
+          </p>
+          <ul class="mt-4 space-y-2.5 text-sm text-cream/65">
+            <li>
+              <a href="mailto:hola@liaferrer.es" class="transition hover:text-cream">hola@liaferrer.es</a>
+            </li>
+            <li>
+              <a href="tel:+34600123456" class="transition hover:text-cream">+34 600 123 456</a>
+            </li>
+            <li class="leading-relaxed">
+              Calle de la Piedad 12<br />28014 Madrid
+            </li>
+            <li class="pt-1 text-xs text-cream/60">
+              Visitas con cita previa
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div
+        class="mt-12 flex flex-col gap-3 border-t border-cream/10 pt-6 text-[11px] text-cream/60 sm:flex-row sm:items-center sm:justify-between">
+        <p>
+          © <span id="year">2026</span> Lía Ferrer Interiorismo. Todos los
+          derechos reservados.
+        </p>
+        <p class="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <a href="#" class="transition hover:text-cream">Aviso legal</a>
+          <span aria-hidden="true">·</span>
+          <a href="#" class="transition hover:text-cream">Privacidad</a>
+          <span aria-hidden="true">·</span>
+          <span>Diseñado con calma en Madrid</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volver arriba -->
+  <button id="to-top" type="button"
+    class="to-top fixed bottom-5 right-5 z-40 grid h-11 w-11 place-items-center rounded-full bg-ink text-cream shadow-soft transition hover:bg-clay sm:bottom-6 sm:right-6"
+    aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+      stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+      <path d="M12 19V5M6 11l6-6 6 6" />
+    </svg>
+  </button>
+
+  <!-- Modal de proyecto -->
+  <div id="project-modal" class="modal fixed inset-0 z-[90] items-center justify-center p-4 sm:p-6" role="dialog"
+    aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="absolute inset-0 bg-ink/70 backdrop-blur-sm" data-close-modal aria-hidden="true"></div>
+
+    <div class="modal-panel relative max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-[2rem] bg-cream shadow-2xl">
+      <button id="modal-close" type="button"
+        class="absolute right-4 top-4 z-20 grid h-10 w-10 place-items-center rounded-full bg-cream/90 text-ink shadow-sm backdrop-blur transition hover:bg-ink hover:text-cream"
+        aria-label="Cerrar proyecto">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+          class="h-4 w-4" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" />
+        </svg>
+      </button>
+
+      <div class="grid md:grid-cols-2">
+        <div class="h-64 bg-linen md:h-auto md:min-h-[520px]">
+          <img id="modal-img" src="assets/img/project-salon.jpg" alt="" class="h-full w-full object-cover" />
+        </div>
+        <div class="flex flex-col justify-center p-6 sm:p-9">
+          <p id="modal-category" class="eyebrow">Salón</p>
+          <h3 id="modal-title" class="mt-4 font-display text-3xl font-bold tracking-[-0.02em] sm:text-4xl">
+            Casa Almagro
+          </h3>
+          <p id="modal-meta" class="mt-2 text-[11px] uppercase tracking-[0.14em] text-ink/65">
+            Madrid · 2025 · 120 m²
+          </p>
+          <p id="modal-desc" class="mt-5 text-sm leading-relaxed text-ink/65">
+            Descripción del proyecto.
+          </p>
+          <a href="#contacto" data-close-modal class="btn btn-primary mt-7 w-fit">
+            Quiero algo así
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+              stroke-linejoin="round" class="h-4 w-4" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+
+</html>
