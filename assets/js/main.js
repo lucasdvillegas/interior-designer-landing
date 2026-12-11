@@ -1,6 +1,4 @@
-/* ==========================================================================
-   Lía Ferrer · Interiorismo — interacciones
-   ========================================================================== */
+/* Lía Ferrer · Interiorismo — interacciones */
 (() => {
   "use strict";
 
@@ -10,15 +8,11 @@
     "(prefers-reduced-motion: reduce)"
   ).matches;
 
-  /* ------------------------------------------------------------------------
-     Año del footer
-     ------------------------------------------------------------------------ */
+  /* Año del footer */
   const yearEl = $("#year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-  /* ------------------------------------------------------------------------
-     Header con fondo al hacer scroll + botón «volver arriba»
-     ------------------------------------------------------------------------ */
+  /* Header con fondo al hacer scroll + botón «volver arriba» */
   const header = $("#site-header");
   const toTop = $("#to-top");
 
@@ -38,9 +32,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     Menú móvil
-     ------------------------------------------------------------------------ */
+  /* Menú móvil */
   const menuBtn = $("#menu-btn");
   const mobileMenu = $("#mobile-menu");
   const iconOpen = $("#icon-open");
@@ -85,9 +77,7 @@
     if (window.innerWidth >= 1024 && menuOpen) setMenu(false);
   });
 
-  /* ------------------------------------------------------------------------
-     Aparición suave de secciones
-     ------------------------------------------------------------------------ */
+  /* Aparición suave de secciones */
   const revealEls = $$(".reveal");
 
   if (prefersReducedMotion || !("IntersectionObserver" in window)) {
@@ -106,9 +96,7 @@
     revealEls.forEach((el) => revealObserver.observe(el));
   }
 
-  /* ------------------------------------------------------------------------
-     Proyectos: datos para el modal
-     ------------------------------------------------------------------------ */
+  /* Proyectos: datos para el modal */
   const projects = {
     almagro: {
       title: "Casa Almagro",
@@ -242,9 +230,7 @@
     }
   });
 
-  /* ------------------------------------------------------------------------
-     Filtros de proyectos
-     ------------------------------------------------------------------------ */
+  /* Filtros de proyectos */
   const filterButtons = $$(".filter-btn");
   const projectItems = $$(".project-item");
   const projectCta = $("#project-cta");
@@ -269,9 +255,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     Carrusel de testimonios
-     ------------------------------------------------------------------------ */
+  /* Carrusel de testimonios */
   const testimonialSection = $("#testimonials");
   const track = $("#testimonial-track");
   const slides = $$(".testimonial-slide");
@@ -347,9 +331,7 @@
     startAutoplay();
   }
 
-  /* ------------------------------------------------------------------------
-     Formulario de contacto (validación + mensaje de confirmación)
-     ------------------------------------------------------------------------ */
+  /* Formulario de contacto (validación + mensaje de confirmación) */
   const form = $("#contact-form");
   const successBox = $("#form-success");
   const successName = $("#success-name");
